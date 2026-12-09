@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `prehash` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # prehash
 
 **bcrypt's 72-byte truncation defeated by SHA-256 pre-hashing — a long-password collision proven blocked both ways in CI.**
